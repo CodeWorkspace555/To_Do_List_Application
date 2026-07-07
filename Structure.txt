@@ -1,0 +1,13 @@
+======================================================================
+📝 TO-DO LIST APP
+======================================================================
+1. Add Task
+2. View All Tasks
+3. View Pending Tasks
+4. Mark Task Complete
+5. Mark Task Incomplete
+6. Delete Task
+7. Update Task
+8. Show Statistics
+9. Exit
+======================================================================
